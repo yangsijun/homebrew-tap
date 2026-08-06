@@ -1,10 +1,10 @@
 class Ding < Formula
   desc "CLI tool that sends push notifications to iPhone/Apple Watch when terminal commands complete"
   homepage "https://github.com/yangsijun/ding"
-  url "https://github.com/yangsijun/ding/releases/download/v0.1.0/ding-0.1.0-macos.zip"
-  sha256 "59f9aec36776db0cf5bc30b1e552a650e1affcb40cbece18c7b5d18c95ee4c32"
+  url "https://github.com/yangsijun/ding/releases/download/v0.2.0/ding-0.2.0-macos.zip"
+  sha256 "2bd49c206dd5ff41078573fd66c32e01819f0773e419004599cac04ede18cd73"
   license "MIT"
-  version "0.1.0"
+  version "0.2.0"
 
   on_macos do
     if Hardware::CPU.arm?
